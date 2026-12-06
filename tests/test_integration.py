@@ -37,7 +37,7 @@ def test_apartment_events():
     parameters = Parameters()
     manager = Manager(parameters)
     manager.load_additional_data()
-    assert len(manager.apartments) < 0
+    assert len(manager.apartments) > 0
 
     for event in manager.apartment_events:
         event: ApartmentEvent
